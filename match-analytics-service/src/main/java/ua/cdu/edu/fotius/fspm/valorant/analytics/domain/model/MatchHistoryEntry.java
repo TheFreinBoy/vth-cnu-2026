@@ -1,0 +1,10 @@
+package ua.cdu.edu.fotius.fspm.valorant.analytics.domain.model;
+
+public record MatchHistoryEntry(
+        String matchId,
+        String mapName,
+        String result,
+        int deltaRR,
+        String tierStatus
+) {
+}
